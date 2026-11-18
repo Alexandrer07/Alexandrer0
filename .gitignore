@@ -1,0 +1,5 @@
+clips/*.mp4
+clips/*.mov
+output/final.mp4
+output/animatic_clips/
+__pycache__/

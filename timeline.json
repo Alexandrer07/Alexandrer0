@@ -1,0 +1,23 @@
+{
+  "title": "Older Than Trees — a 40-second shark evolution documentary",
+  "fps": 24,
+  "width": 1080,
+  "height": 1920,
+  "fade_in": 0.5,
+  "fade_out": 0.8,
+  "segments": [
+    { "id": "shot1",  "file": "shot1.mp4",  "duration": 5.0 },
+    { "id": "shot2",  "file": "shot2.mp4",  "duration": 10.0, "transition": { "type": "fade",      "duration": 1.0 } },
+    { "id": "shot3",  "file": "shot3.mp4",  "duration": 10.0, "transition": { "type": "fade",      "duration": 1.0 } },
+    { "id": "shot4a", "file": "shot4a.mp4", "duration": 5.0,  "transition": { "type": "fade",      "duration": 1.0 } },
+    { "id": "shot4b", "file": "shot4b.mp4", "duration": 5.0,  "transition": { "type": "fadewhite", "duration": 0.4 } },
+    { "id": "shot5a", "file": "shot5a.mp4", "duration": 2.5,  "transition": { "type": "fade",      "duration": 0.8 } },
+    { "id": "shot5b", "file": "shot5b.mp4", "duration": 2.5,  "transition": { "type": "fade",      "duration": 1.0 } }
+  ],
+  "captions": [
+    { "text": "450 MILLION YEARS AGO", "start": 6.0,  "end": 10.5 },
+    { "text": "NO TREES. NOT ONE.",    "start": 16.5, "end": 21.5 },
+    { "text": "66 MILLION YEARS AGO",  "start": 25.8, "end": 29.6 },
+    { "text": "OLDER THAN TREES",      "start": 36.2, "end": 39.4 }
+  ]
+}
